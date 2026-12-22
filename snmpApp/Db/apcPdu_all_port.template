@@ -78,7 +78,7 @@ record(mbbi,"$(SYS)$(DEV)Pwr-Sts")
 	field(ONSV,"NO_ALARM")
 	field(TWSV,"NO_ALARM")
 	field(THSV,"MINOR")
-	field(FRST,"MAJOR")
+	field(FRSV,"MAJOR")
 }
 
 record(ai,"$(SYS)$(DEV)Pwr-I")
